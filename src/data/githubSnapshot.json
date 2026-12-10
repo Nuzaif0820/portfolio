@@ -1,0 +1,167 @@
+{
+  "username": "Nuzaif0820",
+  "profileUrl": "https://github.com/Nuzaif0820",
+  "publicRepos": 8,
+  "followers": 0,
+  "syncedAt": "2026-12-10T10:57:16.552Z",
+  "repos": [
+    {
+      "id": 1491143338,
+      "name": "new-star-mini-mart",
+      "fullName": "Nuzaif0820/new-star-mini-mart",
+      "description": "Repository on GitHub.",
+      "htmlUrl": "https://github.com/Nuzaif0820/new-star-mini-mart",
+      "homepage": null,
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-10T10:26:58Z",
+      "updatedAt": "2026-12-10T10:27:03Z",
+      "topics": []
+    },
+    {
+      "id": 1473464602,
+      "name": "netrix-video-analytics",
+      "fullName": "Nuzaif0820/netrix-video-analytics",
+      "description": "Repository on GitHub.",
+      "htmlUrl": "https://github.com/Nuzaif0820/netrix-video-analytics",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-10T10:18:59Z",
+      "updatedAt": "2026-11-26T17:19:49Z",
+      "topics": []
+    },
+    {
+      "id": 1452873379,
+      "name": "documind-ai",
+      "fullName": "Nuzaif0820/documind-ai",
+      "description": "Repository on GitHub.",
+      "htmlUrl": "https://github.com/Nuzaif0820/documind-ai",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-25T17:08:03Z",
+      "updatedAt": "2026-11-10T16:12:57Z",
+      "topics": []
+    },
+    {
+      "id": 1472064685,
+      "name": "Smart-City",
+      "fullName": "Nuzaif0820/Smart-City",
+      "description": "Repository on GitHub.",
+      "htmlUrl": "https://github.com/Nuzaif0820/Smart-City",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-25T17:00:08Z",
+      "updatedAt": "2026-11-25T16:40:37Z",
+      "topics": []
+    },
+    {
+      "id": 1472014912,
+      "name": "NewStar_Mini_Mart",
+      "fullName": "Nuzaif0820/NewStar_Mini_Mart",
+      "description": "Repository on GitHub.",
+      "htmlUrl": "https://github.com/Nuzaif0820/NewStar_Mini_Mart",
+      "homepage": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-25T16:03:21Z",
+      "updatedAt": "2026-11-25T16:03:27Z",
+      "topics": []
+    },
+    {
+      "id": 1001926125,
+      "name": "CODSOFT",
+      "fullName": "Nuzaif0820/CODSOFT",
+      "description": "Repository on GitHub.",
+      "htmlUrl": "https://github.com/Nuzaif0820/CODSOFT",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-06-14T10:41:26Z",
+      "updatedAt": "2025-06-14T10:41:29Z",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "id": "28515908078",
+      "type": "CreateEvent",
+      "repoName": "Nuzaif0820/netrix-video-analytics",
+      "repoUrl": "https://github.com/Nuzaif0820/netrix-video-analytics",
+      "createdAt": "2026-11-26T17:19:45Z",
+      "action": "Created branch (main)",
+      "detail": "Initialized on GitHub"
+    },
+    {
+      "id": "28411522610",
+      "type": "PushEvent",
+      "repoName": "Nuzaif0820/documind-ai",
+      "repoUrl": "https://github.com/Nuzaif0820/documind-ai",
+      "createdAt": "2026-11-25T17:08:03Z",
+      "action": "Pushed update to main",
+      "detail": "Updated documind-ai on main"
+    },
+    {
+      "id": "28404893971",
+      "type": "PushEvent",
+      "repoName": "Nuzaif0820/documind-ai",
+      "repoUrl": "https://github.com/Nuzaif0820/documind-ai",
+      "createdAt": "2026-11-25T16:24:56Z",
+      "action": "Pushed update to main",
+      "detail": "Updated documind-ai on main"
+    },
+    {
+      "id": "28396362463",
+      "type": "CreateEvent",
+      "repoName": "Nuzaif0820/Smart-City",
+      "repoUrl": "https://github.com/Nuzaif0820/Smart-City",
+      "createdAt": "2026-11-25T16:40:33Z",
+      "action": "Created branch (main)",
+      "detail": "Initialized on GitHub"
+    },
+    {
+      "id": "28387188730",
+      "type": "PushEvent",
+      "repoName": "Nuzaif0820/documind-ai",
+      "repoUrl": "https://github.com/Nuzaif0820/documind-ai",
+      "createdAt": "2026-11-25T16:54:50Z",
+      "action": "Pushed update to main",
+      "detail": "Updated documind-ai on main"
+    },
+    {
+      "id": "28384454050",
+      "type": "PushEvent",
+      "repoName": "Nuzaif0820/documind-ai",
+      "repoUrl": "https://github.com/Nuzaif0820/documind-ai",
+      "createdAt": "2026-11-25T16:31:49Z",
+      "action": "Pushed update to main",
+      "detail": "Updated documind-ai on main"
+    },
+    {
+      "id": "28380216657",
+      "type": "CreateEvent",
+      "repoName": "Nuzaif0820/NewStar_Mini_Mart",
+      "repoUrl": "https://github.com/Nuzaif0820/NewStar_Mini_Mart",
+      "createdAt": "2026-11-25T16:03:22Z",
+      "action": "Created branch (main)",
+      "detail": "Initialized on GitHub"
+    },
+    {
+      "id": "28360672965",
+      "type": "PushEvent",
+      "repoName": "Nuzaif0820/documind-ai",
+      "repoUrl": "https://github.com/Nuzaif0820/documind-ai",
+      "createdAt": "2026-11-25T16:50:28Z",
+      "action": "Pushed update to main",
+      "detail": "Updated documind-ai on main"
+    }
+  ]
+}
