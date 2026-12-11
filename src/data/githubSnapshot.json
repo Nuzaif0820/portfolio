@@ -1,22 +1,22 @@
 {
   "username": "Nuzaif0820",
   "profileUrl": "https://github.com/Nuzaif0820",
-  "publicRepos": 8,
+  "publicRepos": 9,
   "followers": 0,
-  "syncedAt": "2026-12-10T10:57:16.552Z",
+  "syncedAt": "2026-12-11T04:57:23.164Z",
   "repos": [
     {
-      "id": 1491143338,
-      "name": "new-star-mini-mart",
-      "fullName": "Nuzaif0820/new-star-mini-mart",
+      "id": 1491185331,
+      "name": "portfolio",
+      "fullName": "Nuzaif0820/portfolio",
       "description": "Repository on GitHub.",
-      "htmlUrl": "https://github.com/Nuzaif0820/new-star-mini-mart",
-      "homepage": null,
-      "language": "Dart",
+      "htmlUrl": "https://github.com/Nuzaif0820/portfolio",
+      "homepage": "https://portfolio-nuzaif0820.vercel.app",
+      "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-10T10:26:58Z",
-      "updatedAt": "2026-12-10T10:27:03Z",
+      "pushedAt": "2026-12-10T11:08:31Z",
+      "updatedAt": "2026-12-10T11:11:54Z",
       "topics": []
     },
     {
@@ -29,8 +29,22 @@
       "language": "Python",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-10T10:18:59Z",
+      "pushedAt": "2026-12-10T11:03:07Z",
       "updatedAt": "2026-11-26T17:19:49Z",
+      "topics": []
+    },
+    {
+      "id": 1491143338,
+      "name": "new-star-mini-mart",
+      "fullName": "Nuzaif0820/new-star-mini-mart",
+      "description": "Repository on GitHub.",
+      "htmlUrl": "https://github.com/Nuzaif0820/new-star-mini-mart",
+      "homepage": null,
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-10T10:26:58Z",
+      "updatedAt": "2026-12-10T10:27:03Z",
       "topics": []
     },
     {
@@ -73,20 +87,6 @@
       "forks": 0,
       "pushedAt": "2026-11-25T16:03:21Z",
       "updatedAt": "2026-11-25T16:03:27Z",
-      "topics": []
-    },
-    {
-      "id": 1001926125,
-      "name": "CODSOFT",
-      "fullName": "Nuzaif0820/CODSOFT",
-      "description": "Repository on GitHub.",
-      "htmlUrl": "https://github.com/Nuzaif0820/CODSOFT",
-      "homepage": null,
-      "language": "Jupyter Notebook",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2025-06-14T10:41:26Z",
-      "updatedAt": "2025-06-14T10:41:29Z",
       "topics": []
     }
   ],
