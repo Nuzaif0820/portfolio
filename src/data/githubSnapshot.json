@@ -1,22 +1,22 @@
 {
   "username": "Nuzaif0820",
   "profileUrl": "https://github.com/Nuzaif0820",
-  "publicRepos": 9,
+  "publicRepos": 10,
   "followers": 0,
-  "syncedAt": "2026-12-18T17:02:08.664Z",
+  "syncedAt": "2026-12-18T21:24:17.978Z",
   "repos": [
     {
-      "id": 1473464602,
-      "name": "netrix-video-analytics",
-      "fullName": "Nuzaif0820/netrix-video-analytics",
+      "id": 1502491251,
+      "name": "freshly-cafe",
+      "fullName": "Nuzaif0820/freshly-cafe",
       "description": "Repository on GitHub.",
-      "htmlUrl": "https://github.com/Nuzaif0820/netrix-video-analytics",
+      "htmlUrl": "https://github.com/Nuzaif0820/freshly-cafe",
       "homepage": null,
-      "language": "Python",
+      "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-18T16:01:35Z",
-      "updatedAt": "2026-11-26T17:19:49Z",
+      "pushedAt": "2026-12-18T19:56:35Z",
+      "updatedAt": "2026-12-18T19:56:41Z",
       "topics": []
     },
     {
@@ -29,8 +29,22 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-18T11:43:47Z",
+      "pushedAt": "2026-12-18T17:02:09Z",
       "updatedAt": "2026-12-10T11:11:54Z",
+      "topics": []
+    },
+    {
+      "id": 1473464602,
+      "name": "netrix-video-analytics",
+      "fullName": "Nuzaif0820/netrix-video-analytics",
+      "description": "Repository on GitHub.",
+      "htmlUrl": "https://github.com/Nuzaif0820/netrix-video-analytics",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-18T16:01:35Z",
+      "updatedAt": "2026-11-26T17:19:49Z",
       "topics": []
     },
     {
@@ -73,20 +87,6 @@
       "forks": 0,
       "pushedAt": "2026-11-25T17:00:08Z",
       "updatedAt": "2026-11-25T16:40:37Z",
-      "topics": []
-    },
-    {
-      "id": 1472014912,
-      "name": "NewStar_Mini_Mart",
-      "fullName": "Nuzaif0820/NewStar_Mini_Mart",
-      "description": "Repository on GitHub.",
-      "htmlUrl": "https://github.com/Nuzaif0820/NewStar_Mini_Mart",
-      "homepage": null,
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-11-25T16:03:21Z",
-      "updatedAt": "2026-11-25T16:03:27Z",
       "topics": []
     }
   ],
