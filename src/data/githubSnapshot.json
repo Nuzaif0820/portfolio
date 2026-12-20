@@ -3,7 +3,7 @@
   "profileUrl": "https://github.com/Nuzaif0820",
   "publicRepos": 10,
   "followers": 0,
-  "syncedAt": "2026-12-19T20:40:30.399Z",
+  "syncedAt": "2026-12-20T02:43:16.838Z",
   "repos": [
     {
       "id": 1491185331,
@@ -15,7 +15,7 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-19T16:13:10Z",
+      "pushedAt": "2026-12-19T20:40:31Z",
       "updatedAt": "2026-12-10T11:11:54Z",
       "topics": []
     },
@@ -92,6 +92,15 @@
   ],
   "events": [
     {
+      "id": "30687663455",
+      "type": "CreateEvent",
+      "repoName": "Nuzaif0820/freshly-cafe",
+      "repoUrl": "https://github.com/Nuzaif0820/freshly-cafe",
+      "createdAt": "2026-12-18T19:56:36Z",
+      "action": "Created branch (main)",
+      "detail": "Initialized on GitHub"
+    },
+    {
       "id": "30643665615",
       "type": "PushEvent",
       "repoName": "Nuzaif0820/netrix-video-analytics",
@@ -153,15 +162,6 @@
       "createdAt": "2026-11-25T16:24:56Z",
       "action": "Pushed update to main",
       "detail": "Updated documind-ai on main"
-    },
-    {
-      "id": "28396362463",
-      "type": "CreateEvent",
-      "repoName": "Nuzaif0820/Smart-City",
-      "repoUrl": "https://github.com/Nuzaif0820/Smart-City",
-      "createdAt": "2026-11-25T16:40:33Z",
-      "action": "Created branch (main)",
-      "detail": "Initialized on GitHub"
     }
   ]
 }
