@@ -3,7 +3,7 @@
   "profileUrl": "https://github.com/Nuzaif0820",
   "publicRepos": 10,
   "followers": 0,
-  "syncedAt": "2026-12-21T13:45:19.912Z",
+  "syncedAt": "2026-12-21T23:53:25.995Z",
   "repos": [
     {
       "id": 1491185331,
@@ -15,7 +15,7 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-21T02:58:39Z",
+      "pushedAt": "2026-12-21T13:45:20Z",
       "updatedAt": "2026-12-10T11:11:54Z",
       "topics": []
     },
@@ -92,6 +92,15 @@
   ],
   "events": [
     {
+      "id": "30887138513",
+      "type": "PushEvent",
+      "repoName": "Nuzaif0820/freshly-cafe",
+      "repoUrl": "https://github.com/Nuzaif0820/freshly-cafe",
+      "createdAt": "2026-12-20T16:47:41Z",
+      "action": "Pushed update to main",
+      "detail": "Updated freshly-cafe on main"
+    },
+    {
       "id": "30687663455",
       "type": "CreateEvent",
       "repoName": "Nuzaif0820/freshly-cafe",
@@ -151,15 +160,6 @@
       "repoName": "Nuzaif0820/documind-ai",
       "repoUrl": "https://github.com/Nuzaif0820/documind-ai",
       "createdAt": "2026-11-25T17:08:03Z",
-      "action": "Pushed update to main",
-      "detail": "Updated documind-ai on main"
-    },
-    {
-      "id": "28404893971",
-      "type": "PushEvent",
-      "repoName": "Nuzaif0820/documind-ai",
-      "repoUrl": "https://github.com/Nuzaif0820/documind-ai",
-      "createdAt": "2026-11-25T16:24:56Z",
       "action": "Pushed update to main",
       "detail": "Updated documind-ai on main"
     }
