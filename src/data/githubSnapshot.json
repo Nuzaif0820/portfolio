@@ -3,7 +3,7 @@
   "profileUrl": "https://github.com/Nuzaif0820",
   "publicRepos": 10,
   "followers": 0,
-  "syncedAt": "2026-12-21T23:53:25.995Z",
+  "syncedAt": "2026-12-22T04:44:38.627Z",
   "repos": [
     {
       "id": 1491185331,
@@ -15,7 +15,7 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-21T13:45:20Z",
+      "pushedAt": "2026-12-21T23:53:27Z",
       "updatedAt": "2026-12-10T11:11:54Z",
       "topics": []
     },
@@ -92,6 +92,24 @@
   ],
   "events": [
     {
+      "id": "30920285011",
+      "type": "PushEvent",
+      "repoName": "Nuzaif0820/freshly-cafe",
+      "repoUrl": "https://github.com/Nuzaif0820/freshly-cafe",
+      "createdAt": "2026-12-20T16:59:12Z",
+      "action": "Pushed update to main",
+      "detail": "Updated freshly-cafe on main"
+    },
+    {
+      "id": "30913081294",
+      "type": "PushEvent",
+      "repoName": "Nuzaif0820/freshly-cafe",
+      "repoUrl": "https://github.com/Nuzaif0820/freshly-cafe",
+      "createdAt": "2026-12-20T16:00:37Z",
+      "action": "Pushed update to main",
+      "detail": "Updated freshly-cafe on main"
+    },
+    {
       "id": "30887138513",
       "type": "PushEvent",
       "repoName": "Nuzaif0820/freshly-cafe",
@@ -144,24 +162,6 @@
       "createdAt": "2026-12-10T10:26:58Z",
       "action": "Created branch (main)",
       "detail": "Initialized on GitHub"
-    },
-    {
-      "id": "28515908078",
-      "type": "CreateEvent",
-      "repoName": "Nuzaif0820/netrix-video-analytics",
-      "repoUrl": "https://github.com/Nuzaif0820/netrix-video-analytics",
-      "createdAt": "2026-11-26T17:19:45Z",
-      "action": "Created branch (main)",
-      "detail": "Initialized on GitHub"
-    },
-    {
-      "id": "28411522610",
-      "type": "PushEvent",
-      "repoName": "Nuzaif0820/documind-ai",
-      "repoUrl": "https://github.com/Nuzaif0820/documind-ai",
-      "createdAt": "2026-11-25T17:08:03Z",
-      "action": "Pushed update to main",
-      "detail": "Updated documind-ai on main"
     }
   ]
 }
