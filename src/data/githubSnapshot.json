@@ -3,8 +3,22 @@
   "profileUrl": "https://github.com/Nuzaif0820",
   "publicRepos": 10,
   "followers": 0,
-  "syncedAt": "2026-12-27T21:39:57.438Z",
+  "syncedAt": "2026-12-28T03:46:38.978Z",
   "repos": [
+    {
+      "id": 1491185331,
+      "name": "portfolio",
+      "fullName": "Nuzaif0820/portfolio",
+      "description": "Repository on GitHub.",
+      "htmlUrl": "https://github.com/Nuzaif0820/portfolio",
+      "homepage": "https://portfolio-nuzaif0820.vercel.app",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-27T21:39:58Z",
+      "updatedAt": "2026-12-10T11:11:54Z",
+      "topics": []
+    },
     {
       "id": 1502491251,
       "name": "freshly-cafe",
@@ -17,20 +31,6 @@
       "forks": 0,
       "pushedAt": "2026-12-27T14:51:24Z",
       "updatedAt": "2026-12-20T16:09:05Z",
-      "topics": []
-    },
-    {
-      "id": 1491185331,
-      "name": "portfolio",
-      "fullName": "Nuzaif0820/portfolio",
-      "description": "Repository on GitHub.",
-      "htmlUrl": "https://github.com/Nuzaif0820/portfolio",
-      "homepage": "https://portfolio-nuzaif0820.vercel.app",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-27T12:18:20Z",
-      "updatedAt": "2026-12-10T11:11:54Z",
       "topics": []
     },
     {
