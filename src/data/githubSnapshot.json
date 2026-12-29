@@ -3,7 +3,7 @@
   "profileUrl": "https://github.com/Nuzaif0820",
   "publicRepos": 10,
   "followers": 0,
-  "syncedAt": "2026-12-28T15:00:59.300Z",
+  "syncedAt": "2026-12-29T01:21:21.528Z",
   "repos": [
     {
       "id": 1491185331,
@@ -15,7 +15,7 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-28T03:46:40Z",
+      "pushedAt": "2026-12-28T15:01:00Z",
       "updatedAt": "2026-12-10T11:11:54Z",
       "topics": []
     },
@@ -92,6 +92,15 @@
   ],
   "events": [
     {
+      "id": "31601362602",
+      "type": "PushEvent",
+      "repoName": "Nuzaif0820/freshly-cafe",
+      "repoUrl": "https://github.com/Nuzaif0820/freshly-cafe",
+      "createdAt": "2026-12-27T14:21:00Z",
+      "action": "Pushed update to main",
+      "detail": "Updated freshly-cafe on main"
+    },
+    {
       "id": "30920285011",
       "type": "PushEvent",
       "repoName": "Nuzaif0820/freshly-cafe",
@@ -153,15 +162,6 @@
       "createdAt": "2026-12-10T11:03:08Z",
       "action": "Pushed update to main",
       "detail": "Updated netrix-video-analytics on main"
-    },
-    {
-      "id": "29802546526",
-      "type": "CreateEvent",
-      "repoName": "Nuzaif0820/new-star-mini-mart",
-      "repoUrl": "https://github.com/Nuzaif0820/new-star-mini-mart",
-      "createdAt": "2026-12-10T10:26:58Z",
-      "action": "Created branch (main)",
-      "detail": "Initialized on GitHub"
     }
   ]
 }
